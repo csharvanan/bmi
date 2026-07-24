@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header with logo and title -->
+  <header>
+    <img src="logo.png" alt="Logo">
+    <h1>Smart BMI Calculator</h1>
+  </header>
+
+  <div class="container">
+    <h2>✨ Check Your BMI ✨</h2>
+    <input type="number" id="height" placeholder="Enter height (cm)">
+    <input type="number" id="weight" placeholder="Enter weight (kg)">
+    <div class="button-group">
+      <button onclick="calculateBMI()">Calculate BMI</button>
+      <button class="reset" onclick="resetForm()">Reset</button>
+    </div>
+    <div id="result" class="result"></div>
+    <div id="range" class="range"></div>
+    <div id="imageBox" class="image-box"></div>
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>
